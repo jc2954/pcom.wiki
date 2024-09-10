@@ -23,6 +23,7 @@ volts = Amps * Ohms
 watts = volts * amps
 
 
+![IMG_9149](https://github.com/user-attachments/assets/78a0bc8e-d43f-4eb7-8bee-c0ac7fb3b7d6)
 
 
 
