@@ -6,4 +6,18 @@ Basic Electricity
 
 **Short circuit:** Source no load (use of the energy)
 
+**Schematic Diagrams** -- need to read more: _need Photoshop?_
+
+Components:
+
+* Conductors
+* Insulators
+* Resistors: Thermistors, Force sensing resistors
+* Capacitors: Store electricity while current is flowing into them, then release the energy when incoming current is removed
+* Diodes: permit the flow of electricity in one direction and block it in the other direction
+* Switch and pushbuttons: control the flow of current through a junction
+* **Transistor:?**
+
+
+
 
