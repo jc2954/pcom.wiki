@@ -3,6 +3,7 @@ Basic Electricity
 * Voltage: measure the difference in electrical potential (volts)
 * Current: measure the magnitude of electric flow (Amperes, Amps)
 * Resistance: measure a material's ability to oppose the electric flow (Ohms)
+* Electrical Power: (watts)
 
 **Short circuit:** Source no load (use of the energy)
 
@@ -17,6 +18,12 @@ Components:
 * Diodes: permit the flow of electricity in one direction and block it in the other direction
 * Switch and pushbuttons: control the flow of current through a junction
 * **Transistor:?**
+
+volts = Amps * Ohms
+watts = volts * amps
+
+
+
 
 
 
