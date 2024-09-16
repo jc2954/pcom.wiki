@@ -1,0 +1,11 @@
+# Question:
+
+1. How to use multi-meter
+2. How to calculate Pushbutton resistor
+
+Created pushbutton control 2 LED light
+1. Build pushbutton circuit
+2. Parallel connect 2 LED lights (+-)
+3. Connect Arduino digital port 2 to ground before resistor as INPUT
+4. Connect Arduino digital port 2 and 3 before resistor of LEDs as OUTPUT
+
