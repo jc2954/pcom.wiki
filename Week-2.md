@@ -11,3 +11,8 @@ Created pushbutton control 2 LED light
 3. Connect Arduino digital port 2 to ground before resistor as INPUT
 4. Connect Arduino digital port 2 and 3 before resistor of LEDs as OUTPUT
 
+Made Analog and potentiometer work
+1. Potentiometer outer pins for + -. Middle on is for Analog (A0) as output
+2. Digital pin 9 as input -> 220 ohm resister + LED
+
+
