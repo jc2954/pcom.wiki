@@ -2,6 +2,8 @@
 
 1. How to use multi-meter
 2. How to calculate Pushbutton resistor
+3. D13 LED light not turn on when set Analog lab
+4. How far should potentiometer go. I can't push it all in
 
 Created pushbutton control 2 LED light
 1. Build pushbutton circuit
