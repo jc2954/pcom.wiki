@@ -5,7 +5,7 @@ by Don Norman
 
 Two of the most important characteristics of good design are: **Discoverability** and **Understanding**. With complex devices, discoverability and understanding require the aid of manuals or personal instruction. **In the best case**, the products should also be delightful and enjoyable - aesthetic of form and quality of interaction.
 
-Discoverability: Is it possible to figure out how to perform it.
+Discoverability: Is it possible to figure out how to perform it. Discoverability results from appropriate application of five fundamental psychological concepts: affordances, signifiers, constraints, mappings, feedback and **Conceptual model of the system**
 
 Understanding: How is the product supposed to e used. What does it mean
 
@@ -16,5 +16,7 @@ Interaction design: The focus is upon how people interact with technology. The g
 Experience design: The practice of designing products, processes, services, events and environments with a **focus placed on the quality and enjoyment of the total experience** 
 
 Human-centered design: (beside logic and mechanism, human behavior was relevant to the design of technology) The process that ensures that the designs match the needs and capabilities of the people for whom they are intended 
+
+Fundamental Principles of Interaction: 
 
 
