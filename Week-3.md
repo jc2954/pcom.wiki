@@ -15,4 +15,6 @@ Interaction design: The focus is upon how people interact with technology. The g
 
 Experience design: The practice of designing products, processes, services, events and environments with a **focus placed on the quality and enjoyment of the total experience** 
 
+Human-centered design: (beside logic and mechanism, human behavior was relevant to the design of technology) The process that ensures that the designs match the needs and capabilities of the people for whom they are intended 
+
 
