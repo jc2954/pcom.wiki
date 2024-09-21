@@ -43,4 +43,14 @@ https://itp.nyu.edu/physcomp/lessons/digital-input-output/ Figure 1 Shows:
 
 The current has two directions. It can go to ground: through the resistor or through the microcontroller. When the switch is closed, the current will follow the path of least resistance - to the microcontroller pin and the microcontroller pin will then read as high voltage or HIGH. When the switch is open, the resistor connects the digital input to ground, so that it reads as zero voltage or LOW.
 
+**Digital Output**: Allow you to control activities which can have two states. With a digital output, you can either turn something off or on.
+
+Outputs, they produce very little current. the electrical signals that they read and write are mainly changes in voltage, not current. When you want to read an electrical change that is high-current, you limit the current input using a resistor.
+
+**Analog Input**: An analog input to a microcontroller is an input that read a variable voltage that powers the microcontroller itself. Many transducers are available to convert various changing conditions of changing electrical quantities like photocells, Force-sensitive resistors
+Photocells: convert the amount of light falling on them to a varying resistance.
+Thermistors: change resistance in response to changing heat
+Force-sensitive resistors: change resistance based on the changing force applied to the surface of the sensor
+
+
 
