@@ -37,10 +37,10 @@ the foramula is :
 I use 5volts for delivered by arduino and 1,2 volts needed by Del. So : (5-1.2)/330 = 0,01151515
 
 
-Digital inputs: Sense physical world by Yes or No (off and on). If voltage is flowing, the circuit is on, If it is not flowing, the circuit is off. To make a digital circuit, you need a circuit, and a **movable conductor which can either complete the circuit or not **
+****Digital inputs:**** Sense physical world by Yes or No (off and on). If voltage is flowing, the circuit is on, If it is not flowing, the circuit is off. To make a digital circuit, you need a circuit, and a **movable conductor which can either complete the circuit or not **
 
 https://itp.nyu.edu/physcomp/lessons/digital-input-output/ Figure 1 Shows:
 
-The current has two directions. It can go to ground: through the resistor or through the microcontroller.
+The current has two directions. It can go to ground: through the resistor or through the microcontroller. When the switch is closed, the current will follow the path of least resistance - to the microcontroller pin and the microcontroller pin will then read as high voltage or HIGH. When the switch is open, the resistor connects the digital input to ground, so that it reads as zero voltage or LOW.
 
 
