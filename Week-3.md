@@ -52,5 +52,5 @@ Photocells: convert the amount of light falling on them to a varying resistance.
 Thermistors: change resistance in response to changing heat
 Force-sensitive resistors: change resistance based on the changing force applied to the surface of the sensor
 
-
+In order to read these changing resistances, you put them in a circuit and pass a current through them, so that you can see the changing voltage that results. There are few variations on this circuit - voltage divider (variable resistor -> input to microcontroller -> fixed resistor); or potentiometer (variable resistor with 3 connections. the center wiper connects to microcontroller)
 
