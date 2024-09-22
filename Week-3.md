@@ -62,3 +62,18 @@ When ADC read using analogRead(pin) command, the microcontroller stores the resu
 
 use delay(1) after analogRead read one pin after another
 
+**Analog Output**
+
+void setup(){
+pinMode(9, OUTPUT)
+}
+void loop(){
+int onTime = analogRead(A0);
+digitalWrite(9,HEIGH);
+delayMicosecond(onTime);
+digitalWrite(9, LOW);
+delayMicorsecond(1023-onTime);
+}
+
+instead calculate ourselves, we can use analogWrite();
+
