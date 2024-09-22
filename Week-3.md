@@ -62,7 +62,9 @@ When ADC read using analogRead(pin) command, the microcontroller stores the resu
 
 use delay(1) after analogRead read one pin after another
 
-**Analog Output**
+**Analog Output** 
+
+_PWM_
 
 void setup(){
 pinMode(9, OUTPUT)
