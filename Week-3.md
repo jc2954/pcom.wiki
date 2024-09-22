@@ -75,5 +75,5 @@ digitalWrite(9, LOW);
 delayMicorsecond(1023-onTime);
 }
 
-instead calculate ourselves, we can use analogWrite();
+instead calculate ourselves, we can use analogWrite(9, onTime/4); onTime/4 to make 0 to 255
 
