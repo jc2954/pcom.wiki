@@ -66,16 +66,16 @@ use delay(1) after analogRead read one pin after another
 
 _PWM_
 
-void setup(){
-pinMode(9, OUTPUT)
-}
-void loop(){
-int onTime = analogRead(A0);
-digitalWrite(9,HEIGH);
-delayMicosecond(onTime);
-digitalWrite(9, LOW);
-delayMicorsecond(1023-onTime);
-}
+> void setup(){
+> pinMode(9, OUTPUT)
+> }
+> void loop(){
+> int onTime = analogRead(A0);
+> digitalWrite(9,HEIGH);
+> delayMicosecond(onTime);
+> digitalWrite(9, LOW);
+> delayMicorsecond(1023-onTime);
+> }
 
 instead calculate ourselves, we can use analogWrite(9, onTime/4); onTime/4 to make 0 to 255
 
