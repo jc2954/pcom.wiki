@@ -79,3 +79,34 @@ delayMicorsecond(1023-onTime);
 
 instead calculate ourselves, we can use analogWrite(9, onTime/4); onTime/4 to make 0 to 255
 
+# Question:
+
+**1. Speaker not make any sound**
+
+
+
+![IMG_9215](https://github.com/user-attachments/assets/ddb5d4e4-2cc5-48c7-b83f-9e8310496276)
+
+2. digitalRead(pin) doesn't show if the speaker is functioning
+> int buttonState = 0; 
+
+> void setup() {
+>   // put you Serial.begin(9600);  r setup code here, to run once:
+
+>  Serial.begin(9600);  
+>  pinMode(9,OUTPUT);
+> }
+
+> void loop() {
+>   // put your main code here, to run repeatedly:
+>  //int analogValue = analogRead(A0); // read the analog input
+>   //Serial.println(analogValue);      // print it
+>   buttonState =digitalRead(9);
+>   Serial.println(buttonState);
+>   int sensorReading = analogRead(A0);
+>   float frequency = map(sensorReading, 200, 900, 100, 1000);
+>   //tone(8, 440,1000);
+>   //delay(1000);
+>   tone(8, frequency, 10);
+>   delay(10);
+> }
