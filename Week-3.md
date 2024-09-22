@@ -54,3 +54,11 @@ Force-sensitive resistors: change resistance based on the changing force applied
 
 In order to read these changing resistances, you put them in a circuit and pass a current through them, so that you can see the changing voltage that results. There are few variations on this circuit - voltage divider (variable resistor -> input to microcontroller -> fixed resistor); or potentiometer (variable resistor with 3 connections. the center wiper connects to microcontroller)
 
+Since a microcontroller's inputs can read only two values - 0 volts or the controller's supply voltage, an analog input pin needs an extra component to read this changing or analog voltage and convert it to a digital form. An analog-to-digital converter(ADC) is a device that does it. It reads a changing input voltage and convers it to a binary value, which a microcontroller can then store in memory.
+
+The ADC in the Arduino can read the input voltage at a resolution of 10 bits. That is a range of 1024 points. The smallest change it can read is 3.3/1024 = 0.0029 volts. 
+
+When ADC read using analogRead(pin) command, the microcontroller stores the result in memory. It takes an int type variable to store this, because a byte is not big enough to the 10 bits of an ADC reading. A byte can hold only 8 bit, or a range from 0 to 255.
+
+use delay(1) after analogRead read one pin after another
+
