@@ -5,3 +5,5 @@ insulated-gate bipolar transistor. The most common type of transistor is metal-o
 
 Applications: Transistors are used in radios to amplify the weak signals
 
+Bipolar transistor has base, collector and emitter. Small voltage goes from base to emitter, large voltage goes from collector to emitter.
+
