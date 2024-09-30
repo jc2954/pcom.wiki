@@ -32,6 +32,8 @@ a p-type layer between tow n-type layers in a negative-
 
 **Arduino 5+ pin**: you can power your Arduino through the 5V pin with an external regulated 5V power supply. Don't use it to connect USB
 
+**Arduino 3.3v Output**: You can use the 3.3V pin to power sensors and modules that need 3.3V power.It can supply about 100 to 150mA of current. The 3.3V regulator is connected to the output of the 5V regulator. Drawing current from the 3.3V regulator will dissipate heat in both the 3.3V regulator and the 5V regulator. This means that if you connect a 3.3V device to the 3.3V pin, then it also limits the maximum current you can use for the 5V modules connected to the 5V pin.
+
 If you connect the USB cable to your Arduino, then it provides regulated 5 volts directly to the board, and the 5V regulator is not used. Just like with powering the Arduino directly from the 5V pin, the Vin pin will be left unused. **You cannot power your sensors and modules from the Vin pin. You have to check if the module you are connecting supports 5V power. Some devices are designed for 3.3V only!**
 
 The 5V pin is limited to 500mA of current if you are powering the Arduino with a USB cable. The onboard voltage regulator is rated for 800mA, but due to power dissipation issues, you shouldn't go over 400 to 500mA.
