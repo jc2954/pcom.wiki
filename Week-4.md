@@ -28,7 +28,7 @@ a p-type layer between tow n-type layers in a negative-
 
 **Regulated and unregulated power supply**: The major difference between regulated and uncontrolled power supplies is that regulated power supplies have steady output voltages while unregulated power supplies have output voltages that change based on external factors like temperature, load current, and input voltage.
 
-**Arduino VIN pin**: You can use the Vin pin to Power your Arduino with an unregulated 7 to 12-volt power source. Like a 9V battery or a wall adapter that is in the range of 7 to 12 volts. Alternatively
+**Arduino VIN pin**: You can use the Vin pin to Power your Arduino with an unregulated 7 to 12-volt power source. Like a 9V battery or a wall adapter that is in the range of 7 to 12 volts. Connect the positive output of your 7 to 12 volt power supply to the Vin pin of your Arduino, and the negative to the GND pin. The Vin pin goes to the input of the onboard 5V regulator. The power source you connect to the Vin pin has to be 7 to 12 volts for the regulator to work reliably. It converts the unregulated input voltage to a stable 5V to be used by the Arduino.
 
 **Arduino 5+ pin**: you can power your Arduino through the 5V pin with an external regulated 5V power supply. Don't use it to connect USB
 
