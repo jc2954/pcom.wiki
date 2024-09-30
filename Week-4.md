@@ -26,4 +26,12 @@ a p-type layer between tow n-type layers in a negative-
 
 **Analog Output**: Output (Digital PWM pins): 0 - 255 (<2 8times); 3.3/256
 
+**Regulated and unregulated power supply**: The major difference between regulated and uncontrolled power supplies is that regulated power supplies have steady output voltages while unregulated power supplies have output voltages that change based on external factors like temperature, load current, and input voltage.
+
+**Arduino VIN pin**: You can use the Vin pin to Power your Arduino with an unregulated 7 to 12-volt power source. Like a 9V battery or a wall adapter that is in the range of 7 to 12 volts. Alternatively
+
+**Arduino 5+ pin**: you can power your Arduino through the 5V pin with an external regulated 5V power supply. Don't use it to connect USB
+
+If you connect the USB cable to your Arduino, then it provides regulated 5 volts directly to the board, and the 5V regulator is not used. Just like with powering the Arduino directly from the 5V pin, the Vin pin will be left unused. **You cannot power your sensors and modules from the Vin pin. You have to check if the module you are connecting supports 5V power. Some devices are designed for 3.3V only!**
+
 
