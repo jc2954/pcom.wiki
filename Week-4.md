@@ -34,4 +34,4 @@ a p-type layer between tow n-type layers in a negative-
 
 If you connect the USB cable to your Arduino, then it provides regulated 5 volts directly to the board, and the 5V regulator is not used. Just like with powering the Arduino directly from the 5V pin, the Vin pin will be left unused. **You cannot power your sensors and modules from the Vin pin. You have to check if the module you are connecting supports 5V power. Some devices are designed for 3.3V only!**
 
-
+The 5V pin is limited to 500mA of current if you are powering the Arduino with a USB cable. The onboard voltage regulator is rated for 800mA, but due to power dissipation issues, you shouldn't go over 400 to 500mA.
