@@ -4,3 +4,5 @@
 [Week 2](https://github.com/jc2954/pcom/wiki/Week-2)
 
 [Week 3](https://github.com/jc2954/pcom/wiki/Week-3)
+
+[Week 4](https://github.com/jc2954/pcom/wiki/Week-4)
