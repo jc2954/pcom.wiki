@@ -2,7 +2,8 @@
 
 **Schematic Diagram**
 
-<img width="1456" alt="Mood Box" src="https://github.com/user-attachments/assets/ace812fb-5c37-44c6-a6e7-531e19112185">
+<img width="1456" alt="Mood Box" src="https://github.com/user-attachments/assets/c41c77a4-40ee-49df-8b16-d6037fe5ff2f">
+
 
 **Steps**
 * Analog input from Potentiometer 
