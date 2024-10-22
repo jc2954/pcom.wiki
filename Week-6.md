@@ -10,7 +10,7 @@
 * Connect power to breadboard power
 * Connect ground to breadboard ground
 
-#Stepper motor with H bridge
+# Stepper motor with H bridge
 * Solder head pins to H bridge (should be put head pins on breadboard first to get pins straight)
 * Red wire on Stepper motor should not be connected
 * Standby resister connect to power
