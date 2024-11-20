@@ -41,6 +41,8 @@ The specific frequency at which this energy exchange occurs is call the resonant
 ### Circuit application:
 By carefully choosing the values of the capacitor and inductor, a circuit can be designed to resonate at a desired frequency, allowing it to selectively filter out unwanted frequencies from a signal
 
+## Transistor with resistor
+
 
 
 
