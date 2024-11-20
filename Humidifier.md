@@ -10,15 +10,20 @@ To create a frequency from DC electricity, you need to use an electronic circuit
 
 Polarity of the voltage: (+) or (-)
 
-void makeTone(float frequency) {
+`void makeTone(float frequency) {
   // set the period in microseconds:
+
   int period = (1 / frequency) * 1000000;  
   // turn the speaker on:
+
   digitalWrite(speakerPin, HIGH);
   // delay half the period:
+
   delayMicroseconds(period / 2);
   // turn the speaker off:
+
   digitalWrite(speakerPin, LOW);
   // delay half the period:
+
   delayMicroseconds(period / 2);
-}
+}`
