@@ -27,3 +27,21 @@ Polarity of the voltage: (+) or (-)
 
   delayMicroseconds(period / 2);
 }`
+
+## Capacitor and inductor
+
+When a capacitor and inductor are connected together in a circuit, they can create a specific resonant frequency due to their opposing electrical behaviors, essentially acting like a tuned circuit that oscillates at a particular frequency depending on the values of capacitance and inductance. This is how circuits like radio tuners can select specific frequencies from a signal mix
+
+###Energy exchange:
+When charged, a capacitor stores energy in its electric field, while an inductor stores energy in its magnetic field. When connected, they exchange energy back and forth, causing oscillations.
+
+###Resonant frequency:
+The specific frequency at which this energy exchange occurs is call the resonant frequency, which can be calculated using the formula f=1/(2...) where L is inductance and C is capacitance
+
+### Circuit application:
+By carefully choosing the values of the capacitor and inductor, a circuit can be designed to resonate at a desired frequency, allowing it to selectively filter out unwanted frequencies from a signal
+
+
+
+
+
