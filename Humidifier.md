@@ -43,6 +43,7 @@ By carefully choosing the values of the capacitor and inductor, a circuit can be
 
 ## Transistor with resistor
 
+[555 Timer](https://www.electronics-tutorials.ws/waveforms/555_timer.html)
 
 
 
