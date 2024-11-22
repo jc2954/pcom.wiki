@@ -45,7 +45,7 @@ By carefully choosing the values of the capacitor and inductor, a circuit can be
 
 [555 Timer](https://www.electronics-tutorials.ws/waveforms/555_timer.html)
 
-## Portable humidifier working solution 1
+## Portable humidifier with reusable material working solution 1
 
 9 Vols battery power the humidifier module directly without USB successfully. Observation below
 1. When use 7805ST (5V) regulator, light is shaky and no mist made. 5V is not enough power?
