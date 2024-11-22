@@ -50,7 +50,7 @@ By carefully choosing the values of the capacitor and inductor, a circuit can be
 9 Vols battery power the humidifier module directly without USB successfully. Observation below
 1. When use 7805ST (5V) regulator, light is shaky and no mist made. 5V is not enough power?
 2. Also can be powered through Arduino board
-3. D9 pin doesn't provide enough power to turn the module on
+3. D9 pin doesn't provide enough power to turn the module on but able to turn on a white light
 
 
 
