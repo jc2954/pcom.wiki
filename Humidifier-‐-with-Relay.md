@@ -14,3 +14,9 @@ Need to figure the breadboard in 2 sections. One part to drive Arduino with 780 
 
 https://electronics.stackexchange.com/questions/705069/how-can-i-get-more-current-out-of-my-arduino-nano-33-iot
 
+Like Transistor, the device (-) connect to NO and (+) connect to power supply
+
+
+
+
+
