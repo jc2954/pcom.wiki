@@ -9,3 +9,6 @@ W: 0.36
 Amp: 100mA
 
 Switch max: 10A 30/28VDC
+
+Need to figure the breadboard in 2 sections. One part to drive Arduino with 780 5 V regulator, one part with relay and 9V Mist maker.
+
