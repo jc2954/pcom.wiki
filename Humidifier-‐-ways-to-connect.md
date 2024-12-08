@@ -36,3 +36,5 @@ Power half 3.3v and VIN 5V. Use 5V power the top part where module (+) plug in.
 VIN 5V and 9V (+) parallel connect to Regulator input. Output power top power bus which module (+) plugging too
 
 * VIN 5V plug to top power bus doesn't work and Arduino amber light also flash. Not sure what is going on
+
+![circuit](https://github.com/user-attachments/assets/6dcc1a20-d087-4963-ae64-cc26b8857804)
