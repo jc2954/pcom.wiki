@@ -28,6 +28,9 @@ Power half 3.3v and VIN 5V. Use 5V power the top part where module (+) plug in.
 
 * Module needs 5V
 
+![circuit-usb-transistor](https://github.com/user-attachments/assets/02abe85f-a7b9-4009-9822-01cf41706ae5)
+
+
 # Connect humidifier module from external power(9V battery) with transistor TIP120 and regulator 7805
 
 VIN 5V and 9V (+) parallel connect to Regulator input. Output power top power bus which module (+) plugging too
