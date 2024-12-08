@@ -1,3 +1,21 @@
+**Humidifier Name**: 3Pcs USB Humidifier Module USB Spray Module Circuit Board Atomization Module 5V Atomization Plate Circuit Board Atomization Module Atomizer DIY Incubation Experimental Equipment
+
+**Humidifier Datasheet:**
+
+* PCB board size: 35mm*19mm/1.38*0.75inch
+* Voltage: 5V Current: 300mA
+* Frequency: 110KHz Power: 2W
+* Aperture: 5um
+* Holes: 740
+* Wire length: 80mm/3.15inch
+* Atomized steel sheet diameter: 16mm/0.63inch
+* Rubber ring diameter: 20mm/0.79inch
+* Rubber ring thickness: 4mm/0.16inch
+* Atomizer material: shockproof silicone ring, piezoelectric ceramic ring, stainless steel sheet. Pay attention to the front and back sides during installation. The white piezoelectric ceramic ring surface is the front spray surface, which is installed upward All steel sheet surface is the suction surface on the back, installed downwards
+
+**This module has DIY (+) and (-) for piezo and on and off switch button**
+
+
 # Connect with 3V Relay
 
 NO connect to module(-)
