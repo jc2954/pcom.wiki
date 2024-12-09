@@ -20,7 +20,6 @@
 
 NO connect to module(-)
 
-![circuit-relay](https://github.com/user-attachments/assets/a7cb32ae-8263-40f6-8cb8-93c2cf5c5302)
 ![circuit-relay](https://github.com/user-attachments/assets/bb85686b-314b-472b-812b-bb97f4a6694c)
 
 
