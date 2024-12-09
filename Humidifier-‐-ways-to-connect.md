@@ -34,7 +34,7 @@ During the installation, found 3.3v Arduino couldn't turn on TIP 120. Reason fro
 Base-Emitter Voltage (V_BE): The TIP120 requires a higher base-emitter voltage compared to a regular NPN transistor due to its Darlington configuration. The typical V_BE for a Darlington pair is around 2.5v to 3v. This leaves very little headroom if the control signal is 3.3v, potentially leading to unreliable operation.
 
 ![circuit-usb-transistor](https://github.com/user-attachments/assets/02abe85f-a7b9-4009-9822-01cf41706ae5)
-![IMG_9546](https://github.com/user-attachments/assets/aecb17fc-3678-498a-baf9-f49abd018e0b)
+
 
 
 # Connect humidifier module from external power(9V battery) with transistor TIP120 and regulator 7805
