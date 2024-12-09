@@ -43,6 +43,7 @@ VIN 5V and 9V (+) parallel connect to Regulator input. Output power top power bu
 * VIN 5V plug to top power bus doesn't work and Arduino amber light also flash. Not sure what is going on
 
 ![circuit](https://github.com/user-attachments/assets/6dcc1a20-d087-4963-ae64-cc26b8857804)
+![IMG_9548](https://github.com/user-attachments/assets/cda406b8-40a5-4cfc-bcac-6cb70c0892b1)
 
 Arduino nano 33 IoT amber light blinking with VIN Pin connect to positive bus power by external 9V with 7805 regulator. Explanation from ChatGTP:
 
