@@ -10,3 +10,5 @@
 [Week 5](https://github.com/jc2954/pcom/wiki/Week-5)
 
 [Humidifier](https://github.com/jc2954/pcom/wiki/Humidifier)
+
+[Humidifier ‐ ways to connect](https://github.com/jc2954/pcom/wiki/Humidifier-%E2%80%90-ways-to-connect)
