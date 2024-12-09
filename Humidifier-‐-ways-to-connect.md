@@ -29,6 +29,10 @@ Power half 3.3v and VIN 5V. Use 5V power the top part where module (+) plug in.
 
 * Module needs 5V
 
+During the installation, found 3.3v Arduino couldn't turn on TIP 120. Reason from ChatGPT:
+
+Base-Emitter Voltage (V_BE): The TIP120 requires a higher base-emitter voltage compared to a regular NPN transistor due to its Darlington configuration. The typical V_BE for a Darlington pair is around 2.5v to 3v. This leaves very little headroom if the control signal is 3.3v, potentially leading to unreliable operation.
+
 ![circuit-usb-transistor](https://github.com/user-attachments/assets/02abe85f-a7b9-4009-9822-01cf41706ae5)
 
 
