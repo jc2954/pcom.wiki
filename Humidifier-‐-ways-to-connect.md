@@ -36,6 +36,7 @@ Base-Emitter Voltage (V_BE): The TIP120 requires a higher base-emitter voltage c
 ![circuit-usb-transistor](https://github.com/user-attachments/assets/02abe85f-a7b9-4009-9822-01cf41706ae5)
 
 
+![IMG_9546](https://github.com/user-attachments/assets/3bf148c2-60de-4426-8df9-693916600e4f)
 
 # Connect humidifier module from external power(9V battery) with transistor TIP120 and regulator 7805
 
