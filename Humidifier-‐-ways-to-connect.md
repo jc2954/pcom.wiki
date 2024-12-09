@@ -45,5 +45,11 @@ VIN 5V and 9V (+) parallel connect to Regulator input. Output power top power bu
 ![circuit](https://github.com/user-attachments/assets/6dcc1a20-d087-4963-ae64-cc26b8857804)
 
 Arduino nano 33 IoT amber light blinking with VIN Pin connect to positive bus power by external 9V with 7805 regulator. Explanation from ChatGTP:
+
+Amber light indicate issue with the power supply or a board issue. I don't think it is board issue.
+
+1. Voltage from the 7805 regulator: ensure the output voltage is stable 5V. Use a multimeter to measure the voltage at the regulator's output. A drop or fluctuation could cause the board to malfunction
+
+2. VIN pin for Nano 33 IoT requires 5-21v input. Ensure the regulator's 5v output is sufficient for the VIN Pin to operate
  
 
